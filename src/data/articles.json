@@ -1,0 +1,96 @@
+[
+  {
+    "id": 102,
+    "title": "มหัศจรรย์แห่งธรรมชาติ: น้ำผึ้ง",
+    "slug": "miracle-of-honey-th",
+    "category": "HAYAT",
+    "image": "/images/honey.jpg",
+    "content": "ประโยชน์ของน้ำผึ้งต่อสุขภาพมนุษย์และกระบวนการผลิตที่ไม่เคยรู้มาก่อน",
+    "author": "สมหญิง รักธรรมชาติ",
+    "date": "26 พฤศจิกายน 2025",
+    "isFeatured": true
+  },
+  {
+    "id": 103,
+    "title": "การเปลี่ยนแปลงของโลกในยุคดิจิทัล",
+    "slug": "world-change-digital-era-th",
+    "category": "GÜNDEM",
+    "image": "/images/tech-impact.jpg",
+    "content": "วิเคราะห์สถานการณ์โลกปัจจุบันและการปรับตัวของสังคมในยุคที่เทคโนโลยีเข้ามามีบทบาทสำคัญ...",
+    "author": "วิชัย ข่าวสด",
+    "date": "27 พฤศจิกายน 2025"
+  },
+  {
+    "id": 105,
+    "title": "ครอบครัวยุคใหม่กับการสื่อสาร",
+    "slug": "modern-family-communication-th",
+    "category": "AİLE",
+    "image": "/images/healthy-food.jpg",
+    "content": "วิธีการสร้างความสัมพันธ์ที่แข็งแกร่งในครอบครัวผ่านการสื่อสารที่มีประสิทธิภาพ...",
+    "author": "คุณแม่มือใหม่",
+    "date": "24 พฤศจิกายน 2025"
+  },
+  {
+    "id": 106,
+    "title": "วัฒนธรรมไทยที่ควรอนุรักษ์",
+    "slug": "thai-culture-preservation-th",
+    "category": "KÜLTÜR",
+    "image": "/images/history-edu.jpg",
+    "content": "สืบสานประเพณีและวัฒนธรรมไทยอันงดงามให้คงอยู่สืบไป...",
+    "author": "อาจารย์ ศิลป์",
+    "date": "23 พฤศจิกายน 2025"
+  },
+  {
+    "id": 1,
+    "title": "Mide İçin Yanlış Bilinenler",
+    "slug": "mide-icin-yanlis-bilinenler",
+    "category": "SAĞLIK",
+    "image": "/images/stomach-health.jpg",
+    "content": "Mide sağlığı hakkında doğru bilinen yanlışlar ve dikkat edilmesi gerekenler...",
+    "author": "Dr. Ahmet Yılmaz",
+    "date": "26 Kasım 2025",
+    "isFeatured": true
+  },
+  {
+    "id": 2,
+    "title": "Doğanın Mucizesi: Bal",
+    "slug": "doganin-mucizesi-bal",
+    "category": "HAYAT",
+    "image": "/images/honey.jpg",
+    "content": "Balın insan sağlığına faydaları ve üretim süreci hakkında bilinmeyenler.",
+    "author": "Ayşe Demir",
+    "date": "25 Kasım 2025",
+    "isFeatured": true
+  },
+  {
+    "id": 3,
+    "title": "Teknolojinin İnsan Hayatına Etkileri",
+    "slug": "teknolojinin-etkileri",
+    "category": "TEKNOLOJİ",
+    "image": "/images/tech-impact.jpg",
+    "content": "Gelişen teknolojinin günlük yaşamımızdaki yeri ve geleceği.",
+    "author": "Mehmet Kaya",
+    "date": "24 Kasım 2025"
+  },
+  {
+    "id": 4,
+    "title": "Osmanlı'da Eğitim Sistemi",
+    "slug": "osmanlida-egitim",
+    "category": "TARİH",
+    "image": "/images/history-edu.jpg",
+    "content": "Osmanlı dönemindeki eğitim kurumları ve yöntemleri.",
+    "author": "Prof. Dr. Ali Vural",
+    "date": "23 Kasım 2025"
+  },
+  {
+    "id": 1764239037859,
+    "title": "Ottoman empire",
+    "slug": "ottoman-empire",
+    "content": "66666\r\nHow to Integrate with WordPress\r\nYou have built a modern web application using Next.js (React). WordPress is a CMS built with PHP. Because they use different programming languages, you cannot simply \"install\" this code into WordPress like a plugin.\r\n\r\nHowever, you have two excellent options to combine them:\r\n\r\nOption 1: Headless WordPress (Recommended)\r\nKeep your Next.js app, use WordPress for content.\r\n\r\nIn this model, you use WordPress only to write articles (the Admin panel). Your Next.js app fetches that content and displays it. This gives you the best of both worlds: the easy writing experience of WordPress and the high performance/design of Next.js.\r\n\r\nSteps to Implement:",
+    "category": "KÜLTÜR",
+    "author": "Tester",
+    "date": "27 Kasım 2025",
+    "image": "/images/logo.png",
+    "isFeatured": false
+  }
+]
